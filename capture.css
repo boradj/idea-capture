@@ -1,0 +1,13 @@
+:root { color-scheme: dark; }
+body { margin: 0; font: 18px system-ui, sans-serif; background: #111; color: #eee; }
+main { max-width: 420px; margin: 0 auto; padding: 24px 16px; display: grid; gap: 14px; }
+h1 { margin: 0; font-size: 22px; }
+#status { margin: 0; min-height: 1.4em; }
+#status.ok { color: #6fdc8c; }
+#status.err { color: #ff8080; }
+#rec { height: 160px; font-size: 28px; border-radius: 80px; border: 0; background: #2a6df4; color: #fff; }
+#rec[aria-pressed="true"] { background: #d83a3a; }
+#timer, #queue { margin: 0; text-align: center; color: #aaa; min-height: 1.2em; }
+textarea, input { width: 100%; box-sizing: border-box; font: inherit; padding: 10px; background: #1c1c1c; color: #eee; border: 1px solid #444; border-radius: 8px; }
+button { font: inherit; padding: 12px; border-radius: 8px; border: 1px solid #555; background: #222; color: #eee; }
+#rec { padding: 0; }

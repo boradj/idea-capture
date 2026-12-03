@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src https://discord.com; manifest-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="theme-color" content="#111111">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg">
+<link rel="stylesheet" href="capture.css">
+<title>Idea</title>
+</head>
+<body>
+<main>
+  <h1>Idea</h1>
+  <p id="status" role="status">Ready</p>
+
+  <button id="rec" type="button" aria-pressed="false">Record</button>
+  <p id="timer" aria-live="off"></p>
+
+  <textarea id="text" rows="3" placeholder="or type an idea"></textarea>
+  <button id="send-text" type="button">Send text</button>
+
+  <p id="queue"></p>
+
+  <details id="setup">
+    <summary>Setup</summary>
+    <label for="hook">Webhook URL (stays in this browser only)</label>
+    <input id="hook" type="password" autocomplete="off" spellcheck="false"
+           placeholder="https://discord.com/api/webhooks/...">
+    <button id="save-hook" type="button">Save</button>
+    <button id="clear-hook" type="button">Forget URL</button>
+  </details>
+</main>
+<script src="capture.js"></script>
+</body>
+</html>
